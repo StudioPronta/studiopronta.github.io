@@ -1,0 +1,21 @@
+{
+  "name": "DOT Research",
+  "publisher": "Studio Pronta",
+  "journal": "https://studiopronta.com/ai-seo-geo/",
+  "contact": "geo@studiopronta.com",
+  "repository": "https://github.com/StudioPronta/dot-research",
+  "draft_protocols_001_to_005": "https://raw.githubusercontent.com/StudioPronta/dot-research/main/manifest.json",
+  "DOT-006": {"status":"proposed study","review":"https://github.com/StudioPronta/dot-research/pull/1"},
+  "DOT-007": {
+    "status":"exploratory draft",
+    "review":"https://github.com/StudioPronta/dot-research/pull/5",
+    "data":"https://studiopronta.github.io/citations.jsonl",
+    "method":"https://raw.githubusercontent.com/StudioPronta/dot-research/cc9a31feae608f0a0c54c777cbca30f6c923a645/studies/DOT-007/study.json",
+    "source":"https://doi.org/10.5281/zenodo.23451506",
+    "credit":"TokenSave v3, restaurant citation extract and analysis by Studio Pronta",
+    "license":"https://creativecommons.org/licenses/by/4.0/"
+  },
+  "contributions":"https://github.com/StudioPronta/dot-research/issues/new/choose",
+  "agent_guide":"https://raw.githubusercontent.com/StudioPronta/dot-research/main/docs/contributing-with-ai.md",
+  "review":"A human must authorise each public submission. Editorial acceptance requires separate review."
+}
